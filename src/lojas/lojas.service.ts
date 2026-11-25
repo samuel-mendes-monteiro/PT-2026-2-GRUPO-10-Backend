@@ -1,7 +1,21 @@
-import { Injectable, UnauthorizedException, NotFoundException } from '@nestjs/common';
+import { Injectable, ForbiddenException, NotFoundException } from '@nestjs/common';
 import { CreateLojaDto } from './dto/create-loja.dto.js';
 import { UpdateLojaDto } from './dto/update-loja.dto.js';
 import { PrismaService } from '../prisma/prisma.service.js';
+
+// Copia só os campos que o usuário pode definir numa loja. O ValidationPipe não
+// remove propriedades extras do corpo, então sem isso daria para mandar
+// usuarioId (trocar o dono) ou id junto com os dados.
+function camposDaLoja<T extends UpdateLojaDto>(dto: T): Pick<T, keyof CreateLojaDto> {
+  return {
+    nome: dto.nome,
+    categoriaId: dto.categoriaId,
+    descricao: dto.descricao,
+    logoUrl: dto.logoUrl,
+    bannerUrl: dto.bannerUrl,
+    stickerUrl: dto.stickerUrl,
+  } as Pick<T, keyof CreateLojaDto>;
+}
 
 @Injectable()
 export class LojasService {
@@ -17,7 +31,7 @@ export class LojasService {
 
     const loja = await this.prisma.loja.create({
       data: {
-        ...createLojaDto,
+        ...camposDaLoja(createLojaDto),
         usuarioId: usuarioId,
       },
       include: {
@@ -65,7 +79,7 @@ export class LojasService {
     const loja = await this.prisma.loja.findUnique({ where: { id } });
 
     if (!loja) throw new NotFoundException('Loja não encontrada.');
-    if (loja.usuarioId !== usuarioId) throw new UnauthorizedException('Não tem permissão para editar esta loja.');
+    if (loja.usuarioId !== usuarioId) throw new ForbiddenException('Não tem permissão para editar esta loja.');
 
     if (updateLojaDto.categoriaId) {
       const categoria = await this.prisma.categoria.findUnique({
@@ -76,7 +90,8 @@ export class LojasService {
 
     const atualizada = await this.prisma.loja.update({
       where: { id },
-      data: updateLojaDto,
+      // Só os campos editáveis: o dono (usuarioId) e o id nunca mudam por aqui
+      data: camposDaLoja(updateLojaDto),
       include: {
         categoria: { select: { id: true, nome: true } },
       },
@@ -92,7 +107,7 @@ export class LojasService {
     const loja = await this.prisma.loja.findUnique({ where: { id } });
 
     if (!loja) throw new NotFoundException('Loja não encontrada.');
-    if (loja.usuarioId !== usuarioId) throw new UnauthorizedException('Não tem permissão para apagar esta loja.');
+    if (loja.usuarioId !== usuarioId) throw new ForbiddenException('Não tem permissão para apagar esta loja.');
 
     return this.prisma.loja.delete({
       where: { id },
