@@ -305,7 +305,11 @@ async function main() {
         descricao: 'Grãos 100% arábica com notas aromáticas de caramelo e chocolate. Torra média balanceada.',
         preco: 28.90,
         estoque: 45,
-        imagens: [`https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?${IMG.produto}`],
+        imagens: [
+          `https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?${IMG.produto}`,
+          `https://images.unsplash.com/photo-1447933601403-0c6688de566e?${IMG.produto}`,
+          `https://images.unsplash.com/photo-1511920170033-f8396924c348?${IMG.produto}`,
+        ],
       },
       {
         loja: 'SuperMercado Bom Preço',
@@ -314,7 +318,11 @@ async function main() {
         descricao: 'Prensagem a frio com acidez máxima de 0,2%. Importado de Portugal.',
         preco: 42.50,
         estoque: 30,
-        imagens: [`https://images.unsplash.com/photo-1474979266404-7eaacbcd87c5?${IMG.produto}`],
+        imagens: [
+          `https://images.unsplash.com/photo-1474979266404-7eaacbcd87c5?${IMG.produto}`,
+          `https://images.unsplash.com/photo-1757801333112-7b89af15c7fe?${IMG.produto}`,
+          `https://images.unsplash.com/photo-1552592074-ea7a91b851b3?${IMG.produto}`,
+        ],
       },
       {
         loja: 'SuperMercado Bom Preço',
@@ -323,7 +331,11 @@ async function main() {
         descricao: 'Vinho encorpado com taninos aveludados e notas de frutas vermelhas maduras.',
         preco: 59.90,
         estoque: 20,
-        imagens: [`https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?${IMG.produto}`],
+        imagens: [
+          `https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?${IMG.produto}`,
+          `https://images.unsplash.com/photo-1610631787813-9eeb1a2386cc?${IMG.produto}`,
+          `https://images.unsplash.com/photo-1606767351797-1664b860ae5a?${IMG.produto}`,
+        ],
       },
       {
         loja: 'SuperMercado Bom Preço',
@@ -332,7 +344,11 @@ async function main() {
         descricao: 'Cerveja artesanal com amargor marcante e aroma cítrico de lúpulos nobres.',
         preco: 16.90,
         estoque: 80,
-        imagens: [`https://images.unsplash.com/photo-1535958636474-b021ee887b13?${IMG.produto}`],
+        imagens: [
+          `https://images.unsplash.com/photo-1535958636474-b021ee887b13?${IMG.produto}`,
+          `https://images.unsplash.com/photo-1597822738124-151fb72dcb79?${IMG.produto}`,
+          `https://images.unsplash.com/photo-1567291612096-635b1896679a?${IMG.produto}`,
+        ],
       },
       {
         loja: 'SuperMercado Bom Preço',
@@ -341,7 +357,11 @@ async function main() {
         descricao: 'Maturado por 12 meses, textura granulada e sabor intenso inconfundível.',
         preco: 34.90,
         estoque: 25,
-        imagens: [`https://images.unsplash.com/photo-1452195100486-9cc805987862?${IMG.produto}`],
+        imagens: [
+          `https://images.unsplash.com/photo-1452195100486-9cc805987862?${IMG.produto}`,
+          `https://images.unsplash.com/photo-1683314573422-649a3c6ad784?${IMG.produto}`,
+          `https://images.unsplash.com/photo-1655662844300-e59c3d2e7587?${IMG.produto}`,
+        ],
       },
       {
         loja: 'SuperMercado Bom Preço',
@@ -350,7 +370,11 @@ async function main() {
         descricao: 'Rende até 60 lavagens. Fórmula com alto poder de remoção de manchas e aroma duradouro.',
         preco: 44.90,
         estoque: 50,
-        imagens: [`https://images.unsplash.com/photo-1585421514738-01798e348b17?${IMG.produto}`],
+        imagens: [
+          `https://images.unsplash.com/photo-1585421514738-01798e348b17?${IMG.produto}`,
+          `https://images.unsplash.com/photo-1626806819282-2c1dc01a5e0c?${IMG.produto}`,
+          `https://images.unsplash.com/photo-1582735689369-4fe89db7114c?${IMG.produto}`,
+        ],
       },
       {
         loja: 'SuperMercado Bom Preço',
@@ -359,7 +383,11 @@ async function main() {
         descricao: 'Elimina 99,9% dos germes e bactérias deixando uma agradável fragrância floral.',
         preco: 11.90,
         estoque: 0, // Indisponível para teste no front
-        imagens: [`https://images.unsplash.com/photo-1628177142898-93e36e4e3a50?${IMG.produto}`],
+        imagens: [
+          `https://images.unsplash.com/photo-1628177142898-93e36e4e3a50?${IMG.produto}`,
+          `https://images.unsplash.com/photo-1563453392212-326f5e854473?${IMG.produto}`,
+          `https://images.unsplash.com/photo-1550963295-019d8a8a61c5?${IMG.produto}`,
+        ],
       },
 
       // ---------- FARMÁCIA ----------
@@ -370,7 +398,11 @@ async function main() {
         descricao: 'Suplemento vitamínico e mineral para fortalecer a imunidade e disposição diária.',
         preco: 49.90,
         estoque: 40,
-        imagens: [`https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?${IMG.produto}`],
+        imagens: [
+          `https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?${IMG.produto}`,
+          `https://images.unsplash.com/photo-1664956618021-73c47736845e?${IMG.produto}`,
+          `https://images.unsplash.com/photo-1707129785947-ddc627a8bab9?${IMG.produto}`,
+        ],
       },
       {
         loja: 'Farmácia Viva Bem',
@@ -379,7 +411,11 @@ async function main() {
         descricao: 'Antioxidante potente que auxilia no bom funcionamento do sistema imunológico.',
         preco: 19.90,
         estoque: 70,
-        imagens: [`https://images.unsplash.com/photo-1550572017-edd951b55104?${IMG.produto}`],
+        imagens: [
+          `https://images.unsplash.com/photo-1550572017-edd951b55104?${IMG.produto}`,
+          `https://images.unsplash.com/photo-1640625696922-1fd63c0b97c9?${IMG.produto}`,
+          `https://images.unsplash.com/photo-1611073061835-e77b1b16d3f3?${IMG.produto}`,
+        ],
       },
       {
         loja: 'Farmácia Viva Bem',
@@ -388,7 +424,11 @@ async function main() {
         descricao: 'Controle de oleosidade por 12 horas, textura leve e acabamento matte invisível.',
         preco: 64.90,
         estoque: 35,
-        imagens: [`https://images.unsplash.com/photo-1556228720-195a672e8a03?${IMG.produto}`],
+        imagens: [
+          `https://images.unsplash.com/photo-1556228720-195a672e8a03?${IMG.produto}`,
+          `https://images.unsplash.com/photo-1623676714504-edd78728155e?${IMG.produto}`,
+          `https://images.unsplash.com/photo-1594055103006-7871176f1a7e?${IMG.produto}`,
+        ],
       },
       {
         loja: 'Farmácia Viva Bem',
@@ -397,7 +437,11 @@ async function main() {
         descricao: 'Proteção contra placa bacteriana e mau hálito sem ardor.',
         preco: 22.90,
         estoque: 50,
-        imagens: [`https://images.unsplash.com/photo-1526947425960-945c6e72858f 1608248597359-577c2e391b42:1608571423902-eed4a5ad8108 1592840496073-e70ba6497ae1:1606144042614-b2417e99c4e3 1580481077195-c3a82104536b:1580480055273-228ff5388ef8 1586015555751-63c29994c6d3:1631549916768-4119b2e5f926 1612287232230-67d7102e1c31:1612287230202-1ff1d85d1bdf?${IMG.produto}`],
+        imagens: [
+          `https://images.unsplash.com/photo-1526947425960-945c6e72858f 1608248597359-577c2e391b42:1608571423902-eed4a5ad8108 1592840496073-e70ba6497ae1:1606144042614-b2417e99c4e3 1580481077195-c3a82104536b:1580480055273-228ff5388ef8 1586015555751-63c29994c6d3:1631549916768-4119b2e5f926 1612287232230-67d7102e1c31:1612287230202-1ff1d85d1bdf?${IMG.produto}`,
+          `https://images.unsplash.com/photo-1626006864160-aa21716d0204?${IMG.produto}`,
+          `https://images.unsplash.com/photo-1622115914441-fe73c383673d?${IMG.produto}`,
+        ],
       },
       {
         loja: 'Farmácia Viva Bem',
@@ -406,7 +450,11 @@ async function main() {
         descricao: 'Camadas absorventes respiráveis e canais de ar que mantêm o bebê sequinho a noite toda.',
         preco: 79.90,
         estoque: 25,
-        imagens: [`https://images.unsplash.com/photo-1515488042361-ee00e0ddd4e4?${IMG.produto}`],
+        imagens: [
+          `https://images.unsplash.com/photo-1515488042361-ee00e0ddd4e4?${IMG.produto}`,
+          `https://images.unsplash.com/photo-1584839404042-8bc21d240e91?${IMG.produto}`,
+          `https://images.unsplash.com/photo-1695998575483-b215c8b2f619?${IMG.produto}`,
+        ],
       },
       {
         loja: 'Farmácia Viva Bem',
@@ -415,7 +463,11 @@ async function main() {
         descricao: 'Barreira protetora contra sujeira e germes com alta fixação.',
         preco: 12.50,
         estoque: 90,
-        imagens: [`https://images.unsplash.com/photo-1583947215259-38e31be8751f?${IMG.produto}`],
+        imagens: [
+          `https://images.unsplash.com/photo-1583947215259-38e31be8751f?${IMG.produto}`,
+          `https://images.unsplash.com/photo-1609840534277-88833ef3ddeb?${IMG.produto}`,
+          `https://images.unsplash.com/photo-1765996796562-ce301df337a0?${IMG.produto}`,
+        ],
       },
 
       // ---------- BELEZA ----------
@@ -426,7 +478,11 @@ async function main() {
         descricao: 'Alta pigmentação, secagem rápida e cobertura uniforme sem ressecar os lábios.',
         preco: 39.90,
         estoque: 40,
-        imagens: [`https://images.unsplash.com/photo-1586495777744-4413f21062fa?${IMG.produto}`],
+        imagens: [
+          `https://images.unsplash.com/photo-1586495777744-4413f21062fa?${IMG.produto}`,
+          `https://images.unsplash.com/photo-1760860992755-c432351d47e9?${IMG.produto}`,
+          `https://images.unsplash.com/photo-1512495967160-4e815a64fba6?${IMG.produto}`,
+        ],
       },
       {
         loja: 'Glow Beleza & Cosméticos',
@@ -435,7 +491,11 @@ async function main() {
         descricao: 'Tons neutros e cintilantes com textura ultrafina e alta fixação.',
         preco: 89.90,
         estoque: 20,
-        imagens: [`https://images.unsplash.com/photo-1512496015851-a90fb38ba796?${IMG.produto}`],
+        imagens: [
+          `https://images.unsplash.com/photo-1512496015851-a90fb38ba796?${IMG.produto}`,
+          `https://images.unsplash.com/photo-1768983224486-b4dcd179b4a5?${IMG.produto}`,
+          `https://images.unsplash.com/photo-1596704017254-9b121068fb31?${IMG.produto}`,
+        ],
       },
       {
         loja: 'Glow Beleza & Cosméticos',
@@ -444,7 +504,11 @@ async function main() {
         descricao: 'Hidratação profunda, preenchimento de linhas finas e luminosidade radiante.',
         preco: 79.90,
         estoque: 35,
-        imagens: [`https://images.unsplash.com/photo-1620916566398-39f1143ab7be?${IMG.produto}`],
+        imagens: [
+          `https://images.unsplash.com/photo-1620916566398-39f1143ab7be?${IMG.produto}`,
+          `https://images.unsplash.com/photo-1713768704571-6aeb0d0e5105?${IMG.produto}`,
+          `https://images.unsplash.com/photo-1620916297397-a4a5402a3c6c?${IMG.produto}`,
+        ],
       },
       {
         loja: 'Glow Beleza & Cosméticos',
@@ -453,7 +517,11 @@ async function main() {
         descricao: 'Finalizador térmico que sela cutículas, reduz o frizz e dá brilho espelhado aos fios.',
         preco: 52.90,
         estoque: 30,
-        imagens: [`https://images.unsplash.com/photo-1608248597359-577c2e391b42?${IMG.produto}`],
+        imagens: [
+          `https://images.unsplash.com/photo-1608248597359-577c2e391b42?${IMG.produto}`,
+          `https://images.unsplash.com/photo-1515377905703-c4788e51af15?${IMG.produto}`,
+          `https://images.unsplash.com/photo-1560264641-1b5191cc63e2?${IMG.produto}`,
+        ],
       },
       {
         loja: 'Glow Beleza & Cosméticos',
@@ -462,7 +530,11 @@ async function main() {
         descricao: 'Fragrância marcante e sofisticada com buquê de jasmim, rosas e baunilha de Madagascar.',
         preco: 229.90,
         estoque: 15,
-        imagens: [`https://images.unsplash.com/photo-1592945403244-b3fbafd7f539?${IMG.produto}`],
+        imagens: [
+          `https://images.unsplash.com/photo-1592945403244-b3fbafd7f539?${IMG.produto}`,
+          `https://images.unsplash.com/photo-1763986665850-6e66549aa8e0?${IMG.produto}`,
+          `https://images.unsplash.com/photo-1594035910387-fea47794261f?${IMG.produto}`,
+        ],
       },
 
       // ---------- MODA ----------
@@ -473,7 +545,11 @@ async function main() {
         descricao: 'Toque macio incomparável, gola redonda reforçada e modelagem regular atemporal.',
         preco: 69.90,
         estoque: 60,
-        imagens: [`https://images.unsplash.com/photo-1521572267360-ee0c2909d518?${IMG.produto}`],
+        imagens: [
+          `https://images.unsplash.com/photo-1521572267360-ee0c2909d518?${IMG.produto}`,
+          `https://images.unsplash.com/photo-1583743814966-8936f5b7be1a?${IMG.produto}`,
+          `https://images.unsplash.com/photo-1618354691373-d851c5c3a990?${IMG.produto}`,
+        ],
       },
       {
         loja: 'Urban Style Modas',
@@ -482,7 +558,11 @@ async function main() {
         descricao: 'Denim 100% algodão com lavagem vintage e bolsos funcionais.',
         preco: 189.90,
         estoque: 18,
-        imagens: [`https://images.unsplash.com/photo-1576995853123-5a10305d93c0?${IMG.produto}`],
+        imagens: [
+          `https://images.unsplash.com/photo-1576995853123-5a10305d93c0?${IMG.produto}`,
+          `https://images.unsplash.com/photo-1611312449408-fcece27cdbb7?${IMG.produto}`,
+          `https://images.unsplash.com/photo-1543076447-215ad9ba6923?${IMG.produto}`,
+        ],
       },
       {
         loja: 'Urban Style Modas',
@@ -491,7 +571,11 @@ async function main() {
         descricao: 'Design minimalista, solado em borracha antiderrapante e palmilha ultra confortável.',
         preco: 249.90,
         estoque: 25,
-        imagens: [`https://images.unsplash.com/photo-1542291026-7eec264c27ff?${IMG.produto}`],
+        imagens: [
+          `https://images.unsplash.com/photo-1542291026-7eec264c27ff?${IMG.produto}`,
+          `https://images.unsplash.com/photo-1600269452121-4f2416e55c28?${IMG.produto}`,
+          `https://images.unsplash.com/photo-1512374382149-233c42b6a83b?${IMG.produto}`,
+        ],
       },
       {
         loja: 'Urban Style Modas',
@@ -500,7 +584,11 @@ async function main() {
         descricao: 'Mecanismo analógico de precisão quartzo, mostrador limpo e pulseira em malha milanesa.',
         preco: 199.90,
         estoque: 15,
-        imagens: [`https://images.unsplash.com/photo-1523275335684-37898b6baf30?${IMG.produto}`],
+        imagens: [
+          `https://images.unsplash.com/photo-1523275335684-37898b6baf30?${IMG.produto}`,
+          `https://images.unsplash.com/photo-1524592094714-0f0654e20314?${IMG.produto}`,
+          `https://images.unsplash.com/photo-1590995505834-e5380bba1865?${IMG.produto}`,
+        ],
       },
       {
         loja: 'Urban Style Modas',
@@ -509,7 +597,11 @@ async function main() {
         descricao: 'Casaco com capuz e calça em tecido felpado macio para manter as crianças aquecidas.',
         preco: 89.90,
         estoque: 30,
-        imagens: [`https://images.unsplash.com/photo-1519238263530-99bdd11df2ea?${IMG.produto}`],
+        imagens: [
+          `https://images.unsplash.com/photo-1519238263530-99bdd11df2ea?${IMG.produto}`,
+          `https://images.unsplash.com/photo-1586038693164-cb7ee3fb8e2c?${IMG.produto}`,
+          `https://images.unsplash.com/photo-1631084412577-9f4d5829be98?${IMG.produto}`,
+        ],
       },
 
       // ---------- ELETRÔNICOS ----------
@@ -520,7 +612,11 @@ async function main() {
         descricao: 'Tela AMOLED 6.6" 120Hz, câmera quádrupla 64MP e bateria de longa duração 5000mAh.',
         preco: 1899.00,
         estoque: 14,
-        imagens: [`https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?${IMG.produto}`],
+        imagens: [
+          `https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?${IMG.produto}`,
+          `https://images.unsplash.com/photo-1598965402089-897ce52e8355?${IMG.produto}`,
+          `https://images.unsplash.com/photo-1480694313141-fce5e697ee25?${IMG.produto}`,
+        ],
       },
       {
         loja: 'TechZone Eletrônicos',
@@ -529,7 +625,11 @@ async function main() {
         descricao: 'Chip A17 Pro, design em titânio aeroespacial e sistema avançado de câmeras 48MP.',
         preco: 6999.00,
         estoque: 8,
-        imagens: [`https://images.unsplash.com/photo-1592750475338-74b7b21085ab?${IMG.produto}`],
+        imagens: [
+          `https://images.unsplash.com/photo-1592750475338-74b7b21085ab?${IMG.produto}`,
+          `https://images.unsplash.com/photo-1760708551271-05d0bc471590?${IMG.produto}`,
+          `https://images.unsplash.com/photo-1710023038502-ba80a70a9f53?${IMG.produto}`,
+        ],
       },
       {
         loja: 'TechZone Eletrônicos',
@@ -538,7 +638,11 @@ async function main() {
         descricao: 'Alta performance para produtividade, corpo em alumínio e tela Full HD antirreflexo.',
         preco: 3799.00,
         estoque: 10,
-        imagens: [`https://images.unsplash.com/photo-1496181133206-80ce9b88a853?${IMG.produto}`],
+        imagens: [
+          `https://images.unsplash.com/photo-1496181133206-80ce9b88a853?${IMG.produto}`,
+          `https://images.unsplash.com/photo-1541807084-5c52b6b3adef?${IMG.produto}`,
+          `https://images.unsplash.com/photo-1773332611612-ffdaa753afb1?${IMG.produto}`,
+        ],
       },
       {
         loja: 'TechZone Eletrônicos',
@@ -547,7 +651,11 @@ async function main() {
         descricao: 'Resolução 4K cristalina, som imersivo Dolby Audio e acesso rápido a todos os apps de streaming.',
         preco: 2499.00,
         estoque: 7,
-        imagens: [`https://images.unsplash.com/photo-1593359677879-a4bb92f829d1?${IMG.produto}`],
+        imagens: [
+          `https://images.unsplash.com/photo-1593359677879-a4bb92f829d1?${IMG.produto}`,
+          `https://images.unsplash.com/photo-1560169897-fc0cdbdfa4d5?${IMG.produto}`,
+          `https://images.unsplash.com/photo-1646861039459-fd9e3aabf3fb?${IMG.produto}`,
+        ],
       },
       {
         loja: 'TechZone Eletrônicos',
@@ -556,7 +664,11 @@ async function main() {
         descricao: 'Driver de 40mm, bateria de até 35 horas e cancelamento de ruído ativo inteligente.',
         preco: 299.90,
         estoque: 40,
-        imagens: [`https://images.unsplash.com/photo-1505740420928-5e560c06d30e?${IMG.produto}`],
+        imagens: [
+          `https://images.unsplash.com/photo-1505740420928-5e560c06d30e?${IMG.produto}`,
+          `https://images.unsplash.com/photo-1618366712010-f4ae9c647dcb?${IMG.produto}`,
+          `https://images.unsplash.com/photo-1766338055584-5ffe426a7e57?${IMG.produto}`,
+        ],
       },
 
       // ---------- JOGOS ----------
@@ -567,7 +679,11 @@ async function main() {
         descricao: 'Carregamento ultrarrápido com SSD dedicado, áudio 3D e compatibilidade com jogos PS5 e PS4.',
         preco: 3699.00,
         estoque: 5,
-        imagens: [`https://images.unsplash.com/photo-1606813907291-d86efa9b94db?${IMG.produto}`],
+        imagens: [
+          `https://images.unsplash.com/photo-1606813907291-d86efa9b94db?${IMG.produto}`,
+          `https://images.unsplash.com/photo-1622297845775-5ff3fef71d13?${IMG.produto}`,
+          `https://images.unsplash.com/photo-1607853202273-797f1c22a38e?${IMG.produto}`,
+        ],
       },
       {
         loja: 'Pixel Play Games',
@@ -576,7 +692,11 @@ async function main() {
         descricao: 'Gatilhos adaptáveis dinâmicos e resposta tátil integrada para maior imersão.',
         preco: 389.90,
         estoque: 20,
-        imagens: [`https://images.unsplash.com/photo-1592840496073-e70ba6497ae1?${IMG.produto}`],
+        imagens: [
+          `https://images.unsplash.com/photo-1592840496073-e70ba6497ae1?${IMG.produto}`,
+          `https://images.unsplash.com/photo-1774103249154-32adc0bf71a7?${IMG.produto}`,
+          `https://images.unsplash.com/photo-1670535787435-63a39a5b8d32?${IMG.produto}`,
+        ],
       },
       {
         loja: 'Pixel Play Games',
@@ -585,7 +705,11 @@ async function main() {
         descricao: 'Tela OLED vibrante de 7 polegadas, suporte ajustável amplo e dock com porta LAN.',
         preco: 2199.00,
         estoque: 8,
-        imagens: [`https://images.unsplash.com/photo-1578301978693-85fa9c0320b9?${IMG.produto}`],
+        imagens: [
+          `https://images.unsplash.com/photo-1578301978693-85fa9c0320b9?${IMG.produto}`,
+          `https://images.unsplash.com/photo-1612036781124-847f8939b154?${IMG.produto}`,
+          `https://images.unsplash.com/photo-1585427795543-33cf23ea2853?${IMG.produto}`,
+        ],
       },
       {
         loja: 'Pixel Play Games',
@@ -594,7 +718,11 @@ async function main() {
         descricao: 'Acionamento linear rápido, iluminação RGB personalizável por tecla e anti-ghosting total.',
         preco: 279.90,
         estoque: 25,
-        imagens: [`https://images.unsplash.com/photo-1511467687858-23d96c32e4ae?${IMG.produto}`],
+        imagens: [
+          `https://images.unsplash.com/photo-1511467687858-23d96c32e4ae?${IMG.produto}`,
+          `https://images.unsplash.com/photo-1595044426077-d36d9236d54a?${IMG.produto}`,
+          `https://images.unsplash.com/photo-1626958390943-a70309376444?${IMG.produto}`,
+        ],
       },
       {
         loja: 'Pixel Play Games',
@@ -603,7 +731,11 @@ async function main() {
         descricao: 'Desempenho de nova geração no menor console de todos os tempos. Totalmente digital.',
         preco: 2399.00,
         estoque: 9,
-        imagens: [`https://images.unsplash.com/photo-1621259182978-fbf93132d53d?${IMG.produto}`],
+        imagens: [
+          `https://images.unsplash.com/photo-1621259182978-fbf93132d53d?${IMG.produto}`,
+          `https://images.unsplash.com/photo-1682939634659-3091157aa3ec?${IMG.produto}`,
+          `https://images.unsplash.com/photo-1604586376807-f73185cf5867?${IMG.produto}`,
+        ],
       },
 
       // ---------- BRINQUEDOS ----------
@@ -614,7 +746,11 @@ async function main() {
         descricao: 'O aclamado jogo de estratégia onde você negocia, constrói e coloniza a ilha de Catan.',
         preco: 249.90,
         estoque: 15,
-        imagens: [`https://images.unsplash.com/photo-1610890716171-6b1bb98ffd09?${IMG.produto}`],
+        imagens: [
+          `https://images.unsplash.com/photo-1610890716171-6b1bb98ffd09?${IMG.produto}`,
+          `https://images.unsplash.com/photo-1629760946220-5693ee4c46ac?${IMG.produto}`,
+          `https://images.unsplash.com/photo-1763875067516-e947790c74ac?${IMG.produto}`,
+        ],
       },
       {
         loja: 'Mundo Mágico Brinquedos',
@@ -623,7 +759,11 @@ async function main() {
         descricao: 'Figura articulada premium com armadura detalhada e acessórios intercambiáveis.',
         preco: 129.90,
         estoque: 20,
-        imagens: [`https://images.unsplash.com/photo-1607604276583-eef5d076aa5f?${IMG.produto}`],
+        imagens: [
+          `https://images.unsplash.com/photo-1607604276583-eef5d076aa5f?${IMG.produto}`,
+          `https://images.unsplash.com/photo-1606663889134-b1dedb5ed8b7?${IMG.produto}`,
+          `https://images.unsplash.com/photo-1558679908-541bcf1249ff?${IMG.produto}`,
+        ],
       },
       {
         loja: 'Mundo Mágico Brinquedos',
@@ -632,7 +772,11 @@ async function main() {
         descricao: 'Estimula a criatividade e coordenação motora de crianças a partir de 4 anos.',
         preco: 159.90,
         estoque: 18,
-        imagens: [`https://images.unsplash.com/photo-1587654780291-39c9404d746b?${IMG.produto}`],
+        imagens: [
+          `https://images.unsplash.com/photo-1587654780291-39c9404d746b?${IMG.produto}`,
+          `https://images.unsplash.com/photo-1633469924738-52101af51d87?${IMG.produto}`,
+          `https://images.unsplash.com/photo-1603558431750-dfa36513aee6?${IMG.produto}`,
+        ],
       },
       {
         loja: 'Mundo Mágico Brinquedos',
@@ -641,7 +785,11 @@ async function main() {
         descricao: 'Super macio, fofinho e preenchido com fibra siliconada hipoalergênica.',
         preco: 149.90,
         estoque: 12,
-        imagens: [`https://images.unsplash.com/photo-1559454403-b8fb88521f11?${IMG.produto}`],
+        imagens: [
+          `https://images.unsplash.com/photo-1559454403-b8fb88521f11?${IMG.produto}`,
+          `https://images.unsplash.com/photo-1602734846297-9299fc2d4703?${IMG.produto}`,
+          `https://images.unsplash.com/photo-1766465182486-1d558f382494?${IMG.produto}`,
+        ],
       },
 
       // ---------- CASA ----------
@@ -652,7 +800,11 @@ async function main() {
         descricao: 'Apoio lombar ajustável, mecanismo relax e encosto em tela mesh respirável.',
         preco: 699.00,
         estoque: 15,
-        imagens: [`https://images.unsplash.com/photo-1580481077195-c3a82104536b?${IMG.produto}`],
+        imagens: [
+          `https://images.unsplash.com/photo-1580481077195-c3a82104536b?${IMG.produto}`,
+          `https://images.unsplash.com/photo-1688578735427-994ecdea3ea4?${IMG.produto}`,
+          `https://images.unsplash.com/photo-1688578735352-9a6f2ac3b70a?${IMG.produto}`,
+        ],
       },
       {
         loja: 'Lar & Conforto',
@@ -661,7 +813,11 @@ async function main() {
         descricao: 'Cozimento uniforme sem grudar, livre de toxinas e cabos soft-touch antitérmicos.',
         preco: 349.90,
         estoque: 18,
-        imagens: [`https://images.unsplash.com/photo-1584269600464-37b1b58a9fe7?${IMG.produto}`],
+        imagens: [
+          `https://images.unsplash.com/photo-1584269600464-37b1b58a9fe7?${IMG.produto}`,
+          `https://images.unsplash.com/photo-1604414499020-f9ac575bc5ec?${IMG.produto}`,
+          `https://images.unsplash.com/photo-1580929753603-10519c6e480a?${IMG.produto}`,
+        ],
       },
       {
         loja: 'Lar & Conforto',
@@ -670,7 +826,11 @@ async function main() {
         descricao: 'Estilo escandinavo, bivolt, perfeita para leitura e home office.',
         preco: 129.90,
         estoque: 30,
-        imagens: [`https://images.unsplash.com/photo-1507473885765-e6ed057f782c?${IMG.produto}`],
+        imagens: [
+          `https://images.unsplash.com/photo-1507473885765-e6ed057f782c?${IMG.produto}`,
+          `https://images.unsplash.com/photo-1519219788971-8d9797e0928e?${IMG.produto}`,
+          `https://images.unsplash.com/photo-1621447980929-6638614633c8?${IMG.produto}`,
+        ],
       },
       {
         loja: 'Lar & Conforto',
@@ -679,7 +839,11 @@ async function main() {
         descricao: 'Toque acetinado macio, inclui lençol com elástico, sobrelençol e duas fronhas.',
         preco: 219.90,
         estoque: 20,
-        imagens: [`https://images.unsplash.com/photo-1522771739844-6a9f6d5f14af?${IMG.produto}`],
+        imagens: [
+          `https://images.unsplash.com/photo-1522771739844-6a9f6d5f14af?${IMG.produto}`,
+          `https://images.unsplash.com/photo-1564019472231-4586c552dc27?${IMG.produto}`,
+          `https://images.unsplash.com/photo-1601276174812-63280a55656e?${IMG.produto}`,
+        ],
       },
       {
         loja: 'Lar & Conforto',
@@ -688,7 +852,11 @@ async function main() {
         descricao: 'Preparo simples de café encorpado sem necessidade de filtro de papel.',
         preco: 89.90,
         estoque: 40,
-        imagens: [`https://images.unsplash.com/photo-1517256064527-09c73fc73e38?${IMG.produto}`],
+        imagens: [
+          `https://images.unsplash.com/photo-1517256064527-09c73fc73e38?${IMG.produto}`,
+          `https://images.unsplash.com/photo-1708127368781-cd5f069a90a5?${IMG.produto}`,
+          `https://images.unsplash.com/photo-1764088356864-6b8b717d6f88?${IMG.produto}`,
+        ],
       },
     ];
 
