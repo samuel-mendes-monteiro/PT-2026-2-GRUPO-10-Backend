@@ -16,9 +16,12 @@ model Usuario {
   nome          String   @db.VarChar(255)
   email         String   @unique @db.VarChar(255)
   senhaHash     String   @map("senha_hash") @db.VarChar(255)
+  senhaVersao Int @default(0) @map("senha_versao")
   fotoPerfilUrl String?  @map("foto_perfil_url") @db.VarChar(255)
   createdAt     DateTime @default(now())
   updatedAt     DateTime @updatedAt
+
+  tokensRecuperacaoSenha TokenRecuperacaoSenha[]
 
   lojas                Loja[]
   avaliacoesProduto    AvaliacaoProduto[]
@@ -28,22 +31,38 @@ model Usuario {
   @@map("usuarios")
 }
 
+model TokenRecuperacaoSenha {
+  id        Int      @id @default(autoincrement())
+  usuarioId Int      @map("usuario_id")
+  tokenHash String   @unique @map("token_hash") @db.VarChar(64)
+  expiresAt DateTime @map("expires_at")
+  createdAt DateTime @default(now())
+
+  usuario Usuario @relation(fields: [usuarioId], references: [id], onDelete: Cascade)
+
+  @@index([usuarioId])
+  @@map("tokens_recuperacao_senha")
+}
+
 model Loja {
-  id         Int      @id @default(autoincrement())
-  usuarioId  Int      @map("usuario_id")
-  nome       String   @db.VarChar(255)
-  descricao  String?  @db.Text
-  logoUrl    String?  @map("logo_url") @db.VarChar(255)
-  bannerUrl  String?  @map("banner_url") @db.VarChar(255)
-  stickerUrl String?  @map("sticker_url") @db.VarChar(255)
-  createdAt  DateTime @default(now())
-  updatedAt  DateTime @updatedAt
+  id          Int      @id @default(autoincrement())
+  usuarioId   Int      @map("usuario_id")
+  categoriaId Int?     @map("categoria_id")
+  nome        String   @db.VarChar(255)
+  descricao   String?  @db.Text
+  logoUrl     String?  @map("logo_url") @db.VarChar(255)
+  bannerUrl   String?  @map("banner_url") @db.VarChar(255)
+  stickerUrl  String?  @map("sticker_url") @db.VarChar(255)
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
 
   usuario    Usuario         @relation(fields: [usuarioId], references: [id], onDelete: Cascade)
+  categoria  Categoria?      @relation(fields: [categoriaId], references: [id], onDelete: SetNull)
   produtos   Produto[]
   avaliacoes AvaliacaoLoja[]
 
   @@index([usuarioId])
+  @@index([categoriaId])
   @@map("lojas")
 }
 
@@ -55,6 +74,7 @@ model Categoria {
   categoriaPai  Categoria?  @relation("Subcategorias", fields: [categoriaPaiId], references: [id], onDelete: SetNull)
   subcategorias Categoria[] @relation("Subcategorias")
   produtos      Produto[]
+  lojas         Loja[]
 
   @@index([categoriaPaiId])
   @@map("categorias")
@@ -134,6 +154,7 @@ model ComentarioAvaliacao {
   usuarioId          Int      @map("usuario_id")
   avaliacaoLojaId    Int?     @map("avaliacao_loja_id")
   avaliacaoProdutoId Int?     @map("avaliacao_produto_id")
+  comentarioPaiId    Int?     @map("comentario_pai_id")
   conteudo           String   @db.Text
   createdAt          DateTime @default(now())
   updatedAt          DateTime @updatedAt
@@ -142,8 +163,14 @@ model ComentarioAvaliacao {
   avaliacaoLoja    AvaliacaoLoja?    @relation(fields: [avaliacaoLojaId], references: [id], onDelete: Cascade)
   avaliacaoProduto AvaliacaoProduto? @relation(fields: [avaliacaoProdutoId], references: [id], onDelete: Cascade)
 
+  // Thread: uma resposta aponta para o comentário que ela responde.
+  // Apagar o comentário pai apaga as respostas (Cascade).
+  comentarioPai ComentarioAvaliacao?  @relation("RespostasComentario", fields: [comentarioPaiId], references: [id], onDelete: Cascade)
+  respostas     ComentarioAvaliacao[] @relation("RespostasComentario")
+
   @@index([usuarioId])
   @@index([avaliacaoLojaId])
   @@index([avaliacaoProdutoId])
+  @@index([comentarioPaiId])
   @@map("comentarios_avaliacao")
 }
